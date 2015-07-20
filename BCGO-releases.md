@@ -1,3 +1,6 @@
+### Latest BCGO release
+ http://purl.obolibrary.org/obo/bcgo.owl
+
 ### Release 2015-07-08
  - [Download](https://raw.githubusercontent.com/obi-bcgo/bcgo/master/release/20150708/bcgo_merged_inferred.owl)
  - Version IRI: http://purl.obolibrary.org/obo/bcgo/2015-07-08/bcgo.owl 
