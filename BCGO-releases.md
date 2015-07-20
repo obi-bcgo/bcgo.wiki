@@ -27,7 +27,7 @@
 
 ### Release 2013-11-27
  - [Download](https://raw.githubusercontent.com/obi-bcgo/bcgo/master/release/20131127/bcgo_merged_inferred.owl)
- - Version IRI: http://purl.obolibrary.org/obo/bcgo/2013-09-12/bcgo.owl 
+ - Version IRI: http://purl.obolibrary.org/obo/bcgo/2013-11-27/bcgo.owl 
  - Release date: 11/27/2013
  - Release Notes: add one class 'differential expression software'
 
