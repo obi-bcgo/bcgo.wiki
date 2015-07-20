@@ -5,7 +5,9 @@
  - [Download](https://raw.githubusercontent.com/obi-bcgo/bcgo/master/release/20150708/bcgo_merged_inferred.owl)
  - Version IRI: http://purl.obolibrary.org/obo/bcgo/2015-07-08/bcgo.owl 
  - Release date: 07/08/2015
- - Release Notes: Add terms for BCBC study data analysis comparison annotation
+ - Release Notes: 
+ 1. Add terms for BCBC study data analysis comparison annotation
+ 1. Using BFO 2.0 classes and RO core relations as top level ontology
 
 ### Release 2015-04-08
  - [Download](https://raw.githubusercontent.com/obi-bcgo/bcgo/master/release/20150408/bcgo_merged_inferred.owl)
